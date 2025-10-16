@@ -4,5 +4,5 @@ yes
 * ah
 * dih
 ### nima gap
-  1.go
-  1.ah~~ah~~
+  1. go
+  2. ah~~ah~~
